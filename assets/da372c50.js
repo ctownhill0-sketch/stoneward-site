@@ -1,0 +1,2 @@
+import{t as e}from"./221aa271.js";import{F as t,Z as n}from"./5afe7476.js";var r,i,a;function o(){return(o=e((()=>{n(),t.loadFonts([]),r=[{explicitInter:!0,fonts:[]}],i=[`.framer-REbox .framer-styles-preset-hrywc1 { border-bottom-left-radius: 8px; border-bottom-right-radius: 8px; border-top-left-radius: 8px; border-top-right-radius: 8px; }`],a=`framer-REbox`})))()}export{o as i,i as n,r,a as t};
+//# sourceMappingURL=t9DovqhPL.CwOjA9ug.mjs.map
